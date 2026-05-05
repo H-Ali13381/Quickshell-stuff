@@ -1,0 +1,33 @@
+{
+  "id": "simple-clock",
+  "title": "Ember Clock",
+  "role": "corner_card",
+  "width": 340,
+  "height": 118,
+  "theme": {
+    "background": "#15100c",
+    "border": "#6f4931",
+    "text": "#ead8b7",
+    "accent": "#d58a3a",
+    "muted": "#8f7861"
+  },
+  "data_bindings": [
+    {
+      "id": "clock",
+      "kind": "system_time",
+      "update_interval_ms": 1000
+    }
+  ],
+  "actions": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "decorative": true
+    },
+    {
+      "id": "rest",
+      "label": "Rest",
+      "decorative": true
+    }
+  ]
+}

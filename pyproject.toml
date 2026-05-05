@@ -1,0 +1,9 @@
+[project]
+name = "linux-widgets"
+version = "0.1.0"
+description = "Sandbox-first Quickshell widget pipeline for AI-generated Linux desktop widgets"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
